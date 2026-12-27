@@ -7,7 +7,7 @@ st.set_page_config(page_title="Restaurant Growth Potential", page_icon="📊", l
 st.title("Restaurant Growth Potential & Strategic Classification")
 st.caption("SkyCity Auckland Restaurants & Bars | Decision-support dashboard")
 
-DATA = Path(__file__).resolve().parents[1] / "data" / "processed_dataset.csv"
+DATA = Path(__file__).resolve().parent / "processed_dataset.csv"
 df = pd.read_csv(DATA)
 
 with st.sidebar:
