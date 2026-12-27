@@ -1,0 +1,15 @@
+Dataset profile
+Rows: 1696
+Columns in original CSV: 30
+Missing values in original file: 0
+Duplicate rows in original file: 0
+Unique restaurants: 1696
+Cuisine categories: 8
+Subregions: 4
+
+Important limitations:
+- The dataset has no latitude/longitude, so the dashboard uses subregion and cluster views, not a true geographic map.
+- The dataset is cross-sectional and has no time history; margin consistency over time cannot be measured. NetMarginProxy is a one-period proxy.
+- DeliveryRadiusKM alone does not measure unmet demand; ExpansionHeadroomProxy is descriptive only.
+- InStoreShare and delivery channel shares may use different denominators; do not add them as though they share one denominator.
+- The five-cluster solution and KPI weights are project assumptions, not externally validated causal estimates.
